@@ -1,0 +1,82 @@
+[
+  {
+    "category": "logic",
+    "difficulty": 1,
+    "puzzle_text": "If all roses are flowers, and this is a rose, what is it?",
+    "solution": "flower",
+    "hint": "Think about categories",
+    "id": "test_001"
+  },
+  {
+    "category": "math",
+    "difficulty": 2,
+    "puzzle_text": "What is 10 \u00d7 5?",
+    "solution": "50",
+    "hint": "Multiplication",
+    "id": "test_002"
+  },
+  {
+    "category": "logic",
+    "difficulty": 3,
+    "puzzle_text": "In a room with 3 switches and 3 bulbs in another room, you can only enter the bulb room once. How do you determine which switch controls which bulb?",
+    "solution": "Turn on switch 1 for 5 min, turn off, turn on switch 2, enter room. Hot+off=1, Hot+on=2, Cold+on=3",
+    "hint": "Use heat as an indicator",
+    "id": "test_003"
+  },
+  {
+    "category": "math",
+    "difficulty": 1,
+    "puzzle_text": "What is 6 + 6?",
+    "solution": "12",
+    "hint": "Simple addition",
+    "id": "test_004"
+  },
+  {
+    "category": "logic",
+    "difficulty": 2,
+    "puzzle_text": "Alice is taller than Bob. Bob is taller than Charlie. Who is tallest?",
+    "solution": "Alice",
+    "hint": "Use transitive reasoning",
+    "id": "test_005"
+  },
+  {
+    "category": "math",
+    "difficulty": 3,
+    "puzzle_text": "Solve: x\u00b2 + -8x + 15 = 0",
+    "solution": "x = 5 or x = 3",
+    "hint": "Factor or use quadratic formula",
+    "id": "test_006"
+  },
+  {
+    "category": "logic",
+    "difficulty": 1,
+    "puzzle_text": "If all roses are flowers, and this is a rose, what is it?",
+    "solution": "flower",
+    "hint": "Think about categories",
+    "id": "test_007"
+  },
+  {
+    "category": "math",
+    "difficulty": 2,
+    "puzzle_text": "What is 38 \u00d7 4?",
+    "solution": "152",
+    "hint": "Multiplication",
+    "id": "test_008"
+  },
+  {
+    "category": "logic",
+    "difficulty": 3,
+    "puzzle_text": "In a room with 3 switches and 3 bulbs in another room, you can only enter the bulb room once. How do you determine which switch controls which bulb?",
+    "solution": "Turn on switch 1 for 5 min, turn off, turn on switch 2, enter room. Hot+off=1, Hot+on=2, Cold+on=3",
+    "hint": "Use heat as an indicator",
+    "id": "test_009"
+  },
+  {
+    "category": "math",
+    "difficulty": 1,
+    "puzzle_text": "What is 7 + 9?",
+    "solution": "16",
+    "hint": "Simple addition",
+    "id": "test_010"
+  }
+]

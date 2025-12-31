@@ -1,0 +1,42 @@
+{
+  "name": "TestCollection #0003",
+  "description": "This keycard belonged to a Logic Lords member who solved 3 level puzzles.",
+  "image": "https://test.com/nft/images/0003.png",
+  "external_url": "https://test.com/nft/3",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "Logic Lords"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Category",
+      "value": "Logic"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": 3,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Perk",
+      "value": "+1 Hint"
+    },
+    {
+      "trait_type": "AI Difficulty Score",
+      "value": 6.0,
+      "display_type": "number"
+    }
+  ],
+  "properties": {
+    "puzzle_id": "test_003",
+    "puzzle_category": "logic",
+    "puzzle_difficulty": 3,
+    "faction": "Logic Lords",
+    "tier": "Gold",
+    "perk": "+1 Hint"
+  }
+}

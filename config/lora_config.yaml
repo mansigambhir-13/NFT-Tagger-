@@ -1,0 +1,32 @@
+# LoRA Configuration
+# Define your LoRA models and weight settings
+
+# Default LoRA stack for generation
+default_loras:
+  - name: "style_cyberpunk_v1.safetensors"
+    weight_model: 0.8
+    weight_clip: 0.8
+    type: "style"
+  
+  - name: "character_warrior_v2.safetensors"
+    weight_model: 0.6
+    weight_clip: 0.6
+    type: "character"
+
+# LoRA directory (relative to ComfyUI root)
+lora_directory: "models/loras"
+
+# Weight guidelines
+weight_guidelines:
+  style_primary: 0.6-1.0
+  style_secondary: 0.3-0.6
+  character: 0.5-0.8
+  detail: 0.2-0.5
+  max_combined: 2.0
+
+# LoRA loading order (important for stacking)
+loading_order:
+  - "style"
+  - "character"
+  - "detail"
+

@@ -1,0 +1,42 @@
+{
+  "name": "TestCollection #0004",
+  "description": "This keycard belonged to a Math Consortium member who solved 1 level puzzles.",
+  "image": "https://test.com/nft/images/0004.png",
+  "external_url": "https://test.com/nft/4",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "Math Consortium"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Category",
+      "value": "Math"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": 1,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Perk",
+      "value": "+1 Hint"
+    },
+    {
+      "trait_type": "AI Difficulty Score",
+      "value": 6.5,
+      "display_type": "number"
+    }
+  ],
+  "properties": {
+    "puzzle_id": "test_004",
+    "puzzle_category": "math",
+    "puzzle_difficulty": 1,
+    "faction": "Math Consortium",
+    "tier": "Gold",
+    "perk": "+1 Hint"
+  }
+}

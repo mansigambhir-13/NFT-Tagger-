@@ -1,0 +1,98 @@
+# NFT Trait Configuration for Puzzle-Based NFTs
+
+# Faction definitions
+factions:
+  - name: "Oracle Temple"
+    description: "Masters of logic and pattern recognition"
+    rarity: "common"
+  
+  - name: "Cipher Guild"
+    description: "Code-breakers and encryption experts"
+    rarity: "common"
+  
+  - name: "Math Consortium"
+    description: "Mathematical problem solvers"
+    rarity: "uncommon"
+  
+  - name: "Riddle Masters"
+    description: "Lateral thinking specialists"
+    rarity: "uncommon"
+  
+  - name: "Pattern Seekers"
+    description: "Visual and sequence pattern experts"
+    rarity: "rare"
+  
+  - name: "Logic Lords"
+    description: "Ultimate logical reasoning masters"
+    rarity: "epic"
+  
+  - name: "Cosmic Solvers"
+    description: "Mystical puzzle solvers from beyond"
+    rarity: "legendary"
+
+# Tier definitions
+tiers:
+  - name: "Bronze"
+    rarity: "common"
+    perk: "+1 Hint"
+    color: "#CD7F32"
+  
+  - name: "Silver"
+    rarity: "uncommon"
+    perk: "+2 Hints"
+    color: "#C0C0C0"
+  
+  - name: "Gold"
+    rarity: "rare"
+    perk: "+3 Hints, Skip 1 Puzzle"
+    color: "#FFD700"
+  
+  - name: "Platinum"
+    rarity: "epic"
+    perk: "+5 Hints, Skip 2 Puzzles"
+    color: "#E5E4E2"
+  
+  - name: "Diamond"
+    rarity: "legendary"
+    perk: "Unlimited Hints, Skip 3 Puzzles"
+    color: "#B9F2FF"
+
+# Perk definitions
+perks:
+  - name: "+1 Hint"
+    description: "Gain one additional hint per puzzle"
+    rarity: "common"
+  
+  - name: "+2 Hints"
+    description: "Gain two additional hints per puzzle"
+    rarity: "uncommon"
+  
+  - name: "+3 Hints"
+    description: "Gain three additional hints per puzzle"
+    rarity: "rare"
+  
+  - name: "Skip Puzzle"
+    description: "Skip one puzzle without solving"
+    rarity: "rare"
+  
+  - name: "Time Bonus"
+    description: "Extra time to solve puzzles"
+    rarity: "uncommon"
+  
+  - name: "Solution Preview"
+    description: "See first letter of solution"
+    rarity: "epic"
+
+# Lore templates
+lore_templates:
+  - "This keycard belonged to a {faction} member who solved {difficulty} level puzzles."
+  - "Forged in the {faction} workshops, this {tier} keycard grants access to restricted areas."
+  - "A legendary artifact from the {faction}, this keycard has witnessed countless puzzle battles."
+  - "This {tier} keycard was awarded to a {faction} champion for solving impossible riddles."
+
+# Metadata generation
+metadata_settings:
+  collection_name: "CyberKeycards"
+  base_uri: "https://yourproject.com/nft"
+  description_template: "A {tier} tier keycard from the {faction} faction. {perk_description}"
+

@@ -1,0 +1,5 @@
+# This directory stores generated data
+# - prompts/ : Generated prompt batches
+# - metadata/ : NFT metadata JSONs
+# - images/ : Generated images
+

@@ -1,0 +1,212 @@
+[
+  {
+    "name": "TestCollection #0001",
+    "description": "A legendary artifact from the Logic Lords, this keycard has witnessed countless puzzle battles.",
+    "image": "https://test.com/nft/images/0001.png",
+    "external_url": "https://test.com/nft/1",
+    "attributes": [
+      {
+        "trait_type": "Faction",
+        "value": "Logic Lords"
+      },
+      {
+        "trait_type": "Tier",
+        "value": "Gold"
+      },
+      {
+        "trait_type": "Category",
+        "value": "Logic"
+      },
+      {
+        "trait_type": "Difficulty",
+        "value": 1,
+        "display_type": "number"
+      },
+      {
+        "trait_type": "Perk",
+        "value": "+1 Hint"
+      },
+      {
+        "trait_type": "AI Difficulty Score",
+        "value": 5.0,
+        "display_type": "number"
+      }
+    ],
+    "properties": {
+      "puzzle_id": "test_001",
+      "puzzle_category": "logic",
+      "puzzle_difficulty": 1,
+      "faction": "Logic Lords",
+      "tier": "Gold",
+      "perk": "+1 Hint"
+    }
+  },
+  {
+    "name": "TestCollection #0002",
+    "description": "A legendary artifact from the Math Consortium, this keycard has witnessed countless puzzle battles.",
+    "image": "https://test.com/nft/images/0002.png",
+    "external_url": "https://test.com/nft/2",
+    "attributes": [
+      {
+        "trait_type": "Faction",
+        "value": "Math Consortium"
+      },
+      {
+        "trait_type": "Tier",
+        "value": "Gold"
+      },
+      {
+        "trait_type": "Category",
+        "value": "Math"
+      },
+      {
+        "trait_type": "Difficulty",
+        "value": 2,
+        "display_type": "number"
+      },
+      {
+        "trait_type": "Perk",
+        "value": "+1 Hint"
+      },
+      {
+        "trait_type": "AI Difficulty Score",
+        "value": 5.5,
+        "display_type": "number"
+      }
+    ],
+    "properties": {
+      "puzzle_id": "test_002",
+      "puzzle_category": "math",
+      "puzzle_difficulty": 2,
+      "faction": "Math Consortium",
+      "tier": "Gold",
+      "perk": "+1 Hint"
+    }
+  },
+  {
+    "name": "TestCollection #0003",
+    "description": "This keycard belonged to a Logic Lords member who solved 3 level puzzles.",
+    "image": "https://test.com/nft/images/0003.png",
+    "external_url": "https://test.com/nft/3",
+    "attributes": [
+      {
+        "trait_type": "Faction",
+        "value": "Logic Lords"
+      },
+      {
+        "trait_type": "Tier",
+        "value": "Gold"
+      },
+      {
+        "trait_type": "Category",
+        "value": "Logic"
+      },
+      {
+        "trait_type": "Difficulty",
+        "value": 3,
+        "display_type": "number"
+      },
+      {
+        "trait_type": "Perk",
+        "value": "+1 Hint"
+      },
+      {
+        "trait_type": "AI Difficulty Score",
+        "value": 6.0,
+        "display_type": "number"
+      }
+    ],
+    "properties": {
+      "puzzle_id": "test_003",
+      "puzzle_category": "logic",
+      "puzzle_difficulty": 3,
+      "faction": "Logic Lords",
+      "tier": "Gold",
+      "perk": "+1 Hint"
+    }
+  },
+  {
+    "name": "TestCollection #0004",
+    "description": "This keycard belonged to a Math Consortium member who solved 1 level puzzles.",
+    "image": "https://test.com/nft/images/0004.png",
+    "external_url": "https://test.com/nft/4",
+    "attributes": [
+      {
+        "trait_type": "Faction",
+        "value": "Math Consortium"
+      },
+      {
+        "trait_type": "Tier",
+        "value": "Gold"
+      },
+      {
+        "trait_type": "Category",
+        "value": "Math"
+      },
+      {
+        "trait_type": "Difficulty",
+        "value": 1,
+        "display_type": "number"
+      },
+      {
+        "trait_type": "Perk",
+        "value": "+1 Hint"
+      },
+      {
+        "trait_type": "AI Difficulty Score",
+        "value": 6.5,
+        "display_type": "number"
+      }
+    ],
+    "properties": {
+      "puzzle_id": "test_004",
+      "puzzle_category": "math",
+      "puzzle_difficulty": 1,
+      "faction": "Math Consortium",
+      "tier": "Gold",
+      "perk": "+1 Hint"
+    }
+  },
+  {
+    "name": "TestCollection #0005",
+    "description": "This keycard belonged to a Logic Lords member who solved 2 level puzzles.",
+    "image": "https://test.com/nft/images/0005.png",
+    "external_url": "https://test.com/nft/5",
+    "attributes": [
+      {
+        "trait_type": "Faction",
+        "value": "Logic Lords"
+      },
+      {
+        "trait_type": "Tier",
+        "value": "Platinum"
+      },
+      {
+        "trait_type": "Category",
+        "value": "Logic"
+      },
+      {
+        "trait_type": "Difficulty",
+        "value": 2,
+        "display_type": "number"
+      },
+      {
+        "trait_type": "Perk",
+        "value": "+1 Hint"
+      },
+      {
+        "trait_type": "AI Difficulty Score",
+        "value": 7.0,
+        "display_type": "number"
+      }
+    ],
+    "properties": {
+      "puzzle_id": "test_005",
+      "puzzle_category": "logic",
+      "puzzle_difficulty": 2,
+      "faction": "Logic Lords",
+      "tier": "Platinum",
+      "perk": "+1 Hint"
+    }
+  }
+]

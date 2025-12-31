@@ -1,0 +1,42 @@
+{
+  "name": "TestCollection #0002",
+  "description": "A legendary artifact from the Math Consortium, this keycard has witnessed countless puzzle battles.",
+  "image": "https://test.com/nft/images/0002.png",
+  "external_url": "https://test.com/nft/2",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "Math Consortium"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Category",
+      "value": "Math"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": 2,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Perk",
+      "value": "+1 Hint"
+    },
+    {
+      "trait_type": "AI Difficulty Score",
+      "value": 5.5,
+      "display_type": "number"
+    }
+  ],
+  "properties": {
+    "puzzle_id": "test_002",
+    "puzzle_category": "math",
+    "puzzle_difficulty": 2,
+    "faction": "Math Consortium",
+    "tier": "Gold",
+    "perk": "+1 Hint"
+  }
+}

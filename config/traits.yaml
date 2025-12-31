@@ -1,0 +1,72 @@
+# NFT Trait Configuration
+# Define your trait categories and values here
+
+traits:
+  background:
+    - "cyberpunk city"
+    - "neon void"
+    - "digital realm"
+    - "abstract gradient"
+    - "holographic space"
+    - "neon wasteland"
+    - "virtual matrix"
+    - "quantum field"
+
+  character_type:
+    - "warrior"
+    - "mage"
+    - "rogue"
+    - "android"
+    - "hybrid"
+    - "cyborg"
+    - "hologram"
+    - "entity"
+
+  mood:
+    - "fierce"
+    - "serene"
+    - "mysterious"
+    - "powerful"
+    - "ethereal"
+    - "aggressive"
+    - "calm"
+    - "intense"
+
+  color_scheme:
+    - "neon pink and cyan"
+    - "gold and black"
+    - "purple and green"
+    - "red and silver"
+    - "blue and orange"
+    - "electric blue and white"
+    - "magenta and teal"
+    - "amber and violet"
+
+  accessories:
+    - "glowing tattoos"
+    - "cybernetic implants"
+    - "floating orbs"
+    - "energy weapons"
+    - "ancient artifacts"
+    - "neural interfaces"
+    - "holographic armor"
+    - "quantum crystals"
+
+  quality_tags:
+    - "8k uhd"
+    - "intricate details"
+    - "masterpiece"
+    - "professional photography"
+    - "cinematic lighting"
+    - "highly detailed"
+    - "sharp focus"
+    - "best quality"
+
+# Prompt template
+prompt_template: |
+  A {mood} {character_type} with {accessories}, {color_scheme} color scheme, {background} background, {quality_tags}
+
+# Negative prompt (optional)
+negative_prompt: |
+  blurry, low quality, distorted, deformed, ugly, bad anatomy, watermark, signature, text, lowres, jpeg artifacts
+

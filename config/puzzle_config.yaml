@@ -1,0 +1,99 @@
+# Puzzle Generation Configuration
+
+# Categories and their settings
+categories:
+  logic:
+    enabled: true
+    difficulty_levels: [1, 2, 3, 4, 5]
+    complexity_factors:
+      - "number_of_variables"
+      - "number_of_constraints"
+      - "solution_steps"
+  
+  math:
+    enabled: true
+    difficulty_levels: [1, 2, 3, 4, 5]
+    complexity_factors:
+      - "equation_complexity"
+      - "number_of_operations"
+      - "domain_knowledge"
+  
+  cipher:
+    enabled: true
+    difficulty_levels: [1, 2, 3, 4, 5]
+    cipher_types:
+      - "caesar"
+      - "substitution"
+      - "vigenere"
+      - "rail_fence"
+      - "morse"
+  
+  pattern:
+    enabled: true
+    difficulty_levels: [1, 2, 3, 4, 5]
+    pattern_types:
+      - "sequence"
+      - "matrix"
+      - "visual"
+      - "logical"
+  
+  riddle:
+    enabled: true
+    difficulty_levels: [1, 2, 3, 4, 5]
+    riddle_types:
+      - "wordplay"
+      - "logic"
+      - "lateral_thinking"
+      - "story_based"
+
+# Difficulty mapping
+difficulty_mapping:
+  1:
+    name: "Easy"
+    solve_time_seconds: 30
+    cognitive_load: "low"
+    steps: 1-2
+  
+  2:
+    name: "Medium"
+    solve_time_seconds: 60
+    cognitive_load: "medium"
+    steps: 2-3
+  
+  3:
+    name: "Hard"
+    solve_time_seconds: 120
+    cognitive_load: "high"
+    steps: 3-5
+  
+  4:
+    name: "Expert"
+    solve_time_seconds: 300
+    cognitive_load: "very_high"
+    steps: 5-8
+  
+  5:
+    name: "Master"
+    solve_time_seconds: 600
+    cognitive_load: "extreme"
+    steps: 8+
+
+# AI testing configuration
+ai_testing:
+  models:
+    - name: "gpt-4"
+      provider: "openai"
+      timeout: 60
+    - name: "gpt-3.5-turbo"
+      provider: "openai"
+      timeout: 30
+    - name: "claude-3-opus"
+      provider: "anthropic"
+      timeout: 60
+  
+  scoring:
+    accuracy_weight: 0.6
+    time_weight: 0.4
+    max_score: 10
+    min_score: 0
+
